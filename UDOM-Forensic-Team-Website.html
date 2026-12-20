@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UDOM Private Forensic Investigators Team | Forensic Science &amp; Investigation Support, Dodoma, Tanzania</title>
+<meta name="description" content="Independent forensic consultation, evidence guidance and investigation support by University of Dodoma trained forensic scientists.">
+<style>
+:root{--navy:#081a33;--navy2:#0f2d57;--gold:#c9a24a;--gold2:#e2c176;--char:#242830;--bg:#f4f6f9;--line:#dde2ea;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Source Serif Pro",Georgia,"Times New Roman",serif;color:var(--char);background:var(--bg);line-height:1.65}
+h1,h2,h3,nav,button,label,.btn,.sans{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+/* top bar */
+.topbar{background:#050f1f;color:#aebbd0;font:13px system-ui}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.topbar a{text-decoration:none;color:var(--gold2)}
+/* header */
+header{background:var(--navy);color:var(--white);position:sticky;top:0;z-index:20;border-bottom:3px solid var(--gold)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.brand{text-decoration:none;line-height:1.2}
+.brand b{display:block;font:700 19px Georgia,serif;letter-spacing:.3px}
+.brand small{color:var(--gold2);font:600 11px system-ui;letter-spacing:2px;text-transform:uppercase}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;align-items:center}
+nav a{text-decoration:none;color:#d9e2f0;padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--gold2);border-color:var(--gold)}
+nav a.cta{background:var(--gold);color:var(--navy);padding:9px 16px;border-radius:3px;font-weight:700;border:0}
+/* hero */
+.hero{background:radial-gradient(1200px 500px at 80% -10%,#1a4380 0,transparent 60%),linear-gradient(135deg,var(--navy),var(--navy2));color:var(--white);padding:84px 0 92px}
+.herogrid{display:grid;gap:56px;align-items:center;grid-template-columns:1.05fr .95fr}
+.eyebrow{font:700 12px system-ui;letter-spacing:3px;text-transform:uppercase;color:var(--gold2);margin-bottom:14px}
+.hero h1{font:700 clamp(32px,4.6vw,52px)/1.12 Georgia,serif;margin:0 0 20px}
+.hero p{font-size:18px;color:#cfd9e8;max-width:560px}
+.btn{display:inline-block;padding:14px 26px;border-radius:3px;font-weight:700;font-size:15px;text-decoration:none;margin:10px 12px 0 0;letter-spacing:.2px}
+.btn.gold{background:var(--gold);color:var(--navy)}.btn.gold:hover{background:var(--gold2)}
+.btn.line{border:2px solid var(--gold);color:var(--gold2)}.btn.line:hover{background:rgba(201,162,74,.12)}
+.frame{position:relative;border:1px solid rgba(201,162,74,.6);padding:10px;background:rgba(255,255,255,.04)}
+.frame::before{content:"";position:absolute;inset:-10px 10px 10px -10px;border:2px solid var(--gold);z-index:0;pointer-events:none}
+.frame .ph{position:relative;z-index:1;aspect-ratio:4/3;overflow:hidden;background:#0a2244}
+.frame img,.frame svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.print{position:absolute;inset:0;display:grid;place-items:end center;padding-bottom:18px;background:repeating-radial-gradient(circle at 50% 45%,rgba(201,162,74,.55) 0 2px,transparent 2px 11px),radial-gradient(circle at 50% 45%,#1a4380,#081a33 75%)}.print span{font:600 12px system-ui;letter-spacing:2px;text-transform:uppercase;color:var(--gold2)}
+.cap{position:relative;z-index:1;font:12px system-ui;letter-spacing:1px;text-transform:uppercase;color:var(--gold2);padding:10px 4px 2px}
+/* trust strip */
+.trust{background:var(--white);border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0}
+.trust div{padding:22px 20px;border-right:1px solid var(--line);font:600 14px system-ui;color:var(--navy);display:flex;gap:12px;align-items:center}
+.trust div:last-child{border-right:0}
+.trust i{font-style:normal;color:var(--gold);font-size:22px}
+/* sections */
+section{padding:76px 0}section.alt{background:var(--white)}
+.kicker{font:700 12px system-ui;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+h2{font:700 clamp(26px,3.2vw,36px)/1.2 Georgia,serif;color:var(--navy);margin:0 0 14px}
+.lead{max-width:760px;font-size:17px;margin:0 0 34px;color:#454b57}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--white);border:1px solid var(--line);padding:26px;position:relative;transition:.2s}
+.alt .card{background:var(--bg)}
+.card::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:var(--gold)}
+.card:hover{box-shadow:0 10px 28px rgba(8,26,51,.12);transform:translateY(-2px)}
+.card .n{font:700 13px system-ui;color:var(--gold);letter-spacing:2px;margin-bottom:8px}
+.card h3{margin:0 0 8px;color:var(--navy);font-size:18px}.card p{margin:0;font-size:15px;color:#4a505c}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px}
+ol.steps li{counter-increment:s;background:var(--white);border:1px solid var(--line);padding:18px 20px 18px 72px;position:relative}
+ol.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:20px;top:14px;font:700 26px Georgia,serif;color:var(--gold)}
+.two{display:grid;gap:40px;grid-template-columns:1fr 1fr;align-items:start}
+.quote{border-left:4px solid var(--gold);padding:6px 0 6px 22px;font:italic 20px/1.5 Georgia,serif;color:var(--navy)}
+ul.tick{list-style:none;padding:0;margin:0}
+ul.tick li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid var(--line)}
+ul.tick li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+.help{background:linear-gradient(135deg,var(--navy),var(--navy2));color:var(--white);padding:40px;border:2px solid var(--gold)}
+.help h3{color:var(--gold2);margin:0 0 6px;font-size:24px}
+.help .cols{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:22px}
+.help .c{border-top:1px solid rgba(201,162,74,.5);padding-top:12px;font-size:15px}
+.help .c small{display:block;font:700 11px system-ui;letter-spacing:2px;text-transform:uppercase;color:var(--gold2)}
+.help a{text-decoration:none;font-weight:600}
+.warn{margin-top:22px;font:14px system-ui;color:#c9d6ea;background:rgba(255,255,255,.07);padding:12px 14px}
+form{display:grid;gap:16px}
+.row{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+label{font-weight:600;font-size:13px;color:var(--navy);display:grid;gap:6px;letter-spacing:.3px}
+input,select,textarea{font:16px system-ui;padding:12px;border:1px solid #b5bdc9;border-radius:2px;width:100%;background:#fff}
+textarea{min-height:130px}
+button{background:var(--navy);color:var(--gold2);border:0;padding:16px;font-weight:700;font-size:15px;cursor:pointer;letter-spacing:1px;text-transform:uppercase}
+button:hover{background:var(--navy2)}
+.note{font:13px system-ui;color:#5b6370}
+details{background:var(--white);border:1px solid var(--line);margin-bottom:10px}
+summary{cursor:pointer;padding:16px 20px;font:600 16px system-ui;color:var(--navy)}
+details p{margin:0;padding:0 20px 18px;color:#4a505c}
+footer{background:#050f1f;color:#aab6c9;font:14px system-ui;padding:48px 0 24px;border-top:3px solid var(--gold)}
+footer h4{color:var(--gold2);margin:0 0 10px;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+footer .cols{display:grid;gap:32px;grid-template-columns:2fr 1fr 1fr}
+footer a{color:#d9e2f0;text-decoration:none;display:block;padding:3px 0}footer a:hover{color:var(--gold2)}
+footer .legal{border-top:1px solid #1b2c47;margin-top:30px;padding-top:18px;font-size:12.5px;color:#8392ab}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:860px){.herogrid,.two,.row,footer .cols{grid-template-columns:1fr}.frame::before{display:none}.trust div{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+ <span>Dodoma, Tanzania · Independent Forensic Consultation &amp; Investigation Support</span>
+ <span>Assistance: <a href="tel:+255710391602">+255 710 391 602</a> · <a href="mailto:daudierasto996@gmail.com">daudierasto996@gmail.com</a></span>
+</div></div>
+
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top"><b>UDOM Private Forensic Investigators Team</b><small>University of Dodoma · 2026/2027</small></a>
+  <nav aria-label="Main">
+   <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#police">Police Support</a>
+   <a href="#civil">Civil Cases</a><a href="#standards">Standards</a><a href="#help">Helpline</a>
+   <a class="cta" href="#request">Request Investigation</a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+
+<div class="hero"><div class="wrap herogrid">
+ <div>
+  <div class="eyebrow">Science · Integrity · Justice</div>
+  <h1>Pioneering Forensic Excellence: Bridging Science and Justice in Tanzania</h1>
+  <p>University of Dodoma trained forensic scientists providing objective, evidence-based consultation to law enforcement, legal practitioners, businesses and citizens.</p>
+  <a class="btn gold" href="#request">Consult Our Forensic Experts</a>
+  <a class="btn line" href="#help">Assistance &amp; Guidance Line</a>
+ </div>
+
+ <div>
+  <div class="frame">
+   <div class="ph">
+    <!-- Put your real photo named team-photo.jpg in the same folder as this file. -->
+    <div class="print" aria-hidden="true"><span>Add team-photo.jpg</span></div>
+    <img src="team-photo.jpg" alt="UDOM Private Forensic Investigators Team at work" onerror="this.remove()">
+   </div>
+   <div class="cap">Scene examination · Evidence documentation</div>
+  </div>
+ </div>
+</div></div>
+
+<div class="trust"><div class="wrap">
+ <div><i>◆</i>Scientific Objectivity</div>
+ <div><i>◆</i>Chain-of-Custody Integrity</div>
+ <div><i>◆</i>Strict Confidentiality</div>
+ <div><i>◆</i>Court-Ready Reporting</div>
+</div></div>
+
+<section id="about"><div class="wrap two">
+ <div>
+  <div class="kicker">About Us</div>
+  <h2>Science applied with discipline and integrity</h2>
+  <p>The UDOM Private Forensic Investigators Team brings together forensic science trainees and graduates of the University of Dodoma. We apply scientific method, careful evidence handling and clear reporting to questions that matter to courts, investigators, businesses and families.</p>
+  <p>We operate independently. Where a matter needs accredited laboratory testing or official police action, we refer it to the appropriate authority and support the process.</p>
+ </div>
+ <div class="quote">“Evidence does not take sides. Our duty is to let the science speak clearly and honestly.”</div>
+</div></section>
+
+<section id="expertise" class="alt"><div class="wrap">
+ <div class="kicker">Areas of Expertise</div>
+ <h2>Multidisciplinary forensic capability</h2>
+ <p class="lead">Training across the core forensic disciplines, applied through a single coordinated team.</p>
+ <div class="grid">
+  <div class="card"><div class="n">01</div><h3>Forensic DNA &amp; Serology</h3><p>Biological evidence, human identification and sample integrity.</p></div>
+  <div class="card"><div class="n">02</div><h3>Digital Forensics &amp; Cybercrime</h3><p>Device evidence, digital traces, online fraud and cyberstalking.</p></div>
+  <div class="card"><div class="n">03</div><h3>Forensic Chemistry &amp; Toxicology</h3><p>Poisons, narcotics, accelerants and chemical hazards.</p></div>
+  <div class="card"><div class="n">04</div><h3>Ballistics, Toolmarks &amp; Fingerprints</h3><p>Firearm and toolmark examination; latent print principles.</p></div>
+  <div class="card"><div class="n">05</div><h3>Scene Reconstruction &amp; Evidence Handling</h3><p>Documentation, packaging, labelling and chain of custody.</p></div>
+  <div class="card"><div class="n">06</div><h3>Document Examination</h3><p>Handwriting, signature and forged-document analysis.</p></div>
+ </div>
+</div></section>
+
+<section id="police"><div class="wrap">
+ <div class="kicker">Law Enforcement Partnership</div>
+ <h2>Supporting Tanzania Police Force &amp; criminal investigations</h2>
+ <p class="lead">Where requested and authorised, we provide technical and advisory support to investigators and prosecutors.</p>
+ <ol class="steps">
+  <li><b>Chain-of-custody assurance.</b> Guidance on collecting, packaging and recording evidence so it remains admissible.</li>
+  <li><b>Laboratory testing coordination.</b> Advice on what to test, and referral to accredited laboratories.</li>
+  <li><b>Suspect identification &amp; ballistic matching support.</b> Technical review of trace, print and firearm evidence.</li>
+  <li><b>Cold case review.</b> A fresh scientific reading of historical case material.</li>
+  <li><b>Expert opinion.</b> Clear written technical opinions for investigators and counsel.</li>
+ </ol>
+</div></section>
+
+<section id="civil" class="alt"><div class="wrap">
+ <div class="kicker">Civil &amp; Corporate</div>
+ <h2>Science-backed support for disputes</h2>
+ <p class="lead">Independent technical assistance for non-criminal matters.</p>
+ <div class="grid">
+  <div class="card"><h3>Paternity &amp; Kinship Disputes</h3><p>Guidance on legally acceptable testing routes and reports.</p></div>
+  <div class="card"><h3>Forgery &amp; Signature Disputes</h3><p>Examination of contested wills, contracts and signatures.</p></div>
+  <div class="card"><h3>Corporate Fraud &amp; Digital Tracing</h3><p>Reviewing financial and digital trails in internal investigations.</p></div>
+  <div class="card"><h3>Accident Reconstruction</h3><p>Technical input for insurance and liability questions.</p></div>
+ </div>
+</div></section>
+
+<section id="standards"><div class="wrap two">
+ <div>
+  <div class="kicker">Standards &amp; Ethics</div>
+  <h2>Practice guided by international principles</h2>
+  <p>Our working methods are guided by internationally recognised principles, including ISO/IEC 17025 (competence of testing laboratories) and ISO/IEC 27037 (handling of digital evidence), together with Tanzanian evidence law. We are not an accredited laboratory, and we say so plainly.</p>
+ </div>
+ <ul class="tick">
+  <li>Impartial: findings follow the evidence, not the client</li>
+  <li>Confidential: client information is never disclosed without authority</li>
+  <li>Documented: every step recorded and reproducible</li>
+  <li>Transparent: limits of our methods stated in every opinion</li>
+  <li>Lawful: we work only within Tanzanian law</li>
+ </ul>
+</div></section>
+
+<section id="help" class="alt"><div class="wrap">
+ <div class="help">
+  <h3>Citizen Assistance &amp; Guidance Desk</h3>
+  <div>Confused about evidence, a civil dispute, or where to start? Speak with a team member for initial guidance. <b>Do not tamper with evidence.</b></div>
+  <div class="cols">
+   <div class="c"><small>Assistance line · Erasto Daffa</small><a href="tel:+255710391602">+255 710 391 602</a></div>
+   <div class="c"><small>WhatsApp</small><a href="https://wa.me/255710391602">+255 710 391 602</a><br><a href="https://wa.me/25565147756">+255 65 147 756</a></div>
+   <div class="c"><small>Mr. Deogratius</small><a href="tel:+25565147756">+255 65 147 756</a></div>
+   <div class="c"><small>Email</small><a href="mailto:daudierasto996@gmail.com">daudierasto996@gmail.com</a></div>
+   <div class="c"><small>Location</small>University of Dodoma, Dodoma, Tanzania</div>
+  </div>
+  <div class="warn"><b>Emergency or crime in progress?</b> Contact the Tanzania Police Force immediately on 112 or 999. This team is not an emergency service.</div>
+ </div>
+</div></section>
+
+<section id="request"><div class="wrap two">
+ <div>
+  <div class="kicker">Request Investigation</div>
+  <h2>Confidential case inquiry</h2>
+  <p>Tell us briefly about your situation. We respond with initial guidance and, where appropriate, a proposed course of action. Please do not send original evidence through this form.</p>
+ </div>
+ <form id="f">
+  <div class="row">
+   <label>Full name<input name="name" required></label>
+   <label>Phone or email<input name="contact" required></label>
+  </div>
+  <div class="row">
+   <label>Client type<select name="client"><option>Individual citizen</option><option>Police investigator</option><option>Advocate / legal team</option><option>Corporate</option></select></label>
+   <label>Urgency<select name="urg"><option>Critical</option><option>24–48 hours</option><option>Standard</option></select></label>
+  </div>
+  <label>Case category<select name="cat"><option>Criminal / police support</option><option>Civil matter</option><option>Family / DNA question</option><option>Cybercrime</option><option>Private advisory</option></select></label>
+  <label>Evidence overview<textarea name="msg" required></textarea></label>
+  <button type="submit">Prepare Email</button>
+  <p class="note">This opens your email app with the details filled in.</p>
+ </form>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap">
+ <div class="kicker">FAQ</div>
+ <h2>Frequently asked questions</h2>
+ <details><summary>What should I do if I find evidence?</summary><p>Do not touch, clean or move it. Keep the area secure, note who has been present, and contact the police and then us for guidance.</p></details>
+ <details><summary>Is my inquiry confidential?</summary><p>Yes. Information you share is used only to assess and assist with your matter, and is not disclosed without lawful authority.</p></details>
+ <details><summary>Can your findings be used in court?</summary><p>We prepare clear, documented technical opinions. Admissibility is decided by the court, and where accredited laboratory testing is required we will refer you to an appropriate laboratory.</p></details>
+ <details><summary>Do you replace the police?</summary><p>No. We are an independent support team and work alongside, not in place of, the Tanzania Police Force and the courts.</p></details>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+ <div class="cols">
+  <div><h4>UDOM Private Forensic Investigators Team</h4><p>University of Dodoma, P.O. Box 259, Dodoma, Tanzania.<br>Independent forensic consultation and investigation support.</p></div>
+  <div><h4>Quick Links</h4><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#police">Police Support</a><a href="#civil">Civil Cases</a></div>
+  <div><h4>Contact</h4><a href="tel:+255710391602">+255 710 391 602</a><a href="tel:+25565147756">+255 65 147 756</a><a href="mailto:daudierasto996@gmail.com">daudierasto996@gmail.com</a></div>
+ </div>
+ <div class="legal">This is an independent team of university-trained forensic scientists. It is not an accredited laboratory and does not speak for the University of Dodoma unless stated in writing. Evidence must be handed over only through proper chain-of-custody procedures. © 2026/2027 UDOM Private Forensic Investigators Team.</div>
+</div></footer>
+
+<script>
+var TEAM_EMAIL = "daudierasto996@gmail.com";
+document.getElementById("f").addEventListener("submit",function(e){
+ e.preventDefault();
+ var d=new FormData(e.target),b=[];
+ d.forEach(function(v,k){b.push(k+": "+v)});
+ location.href="mailto:"+TEAM_EMAIL+"?subject="+encodeURIComponent("Case inquiry")+"&body="+encodeURIComponent(b.join("\n"));
+});
+</script>
+</body>
+</html>
